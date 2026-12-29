@@ -1,4 +1,4 @@
-### I'm Oleksandr 👋
+### I'm Oleksandr
 
 I'm a 3rd-year Computer Science student at Lviv Polytechnic National University, focused on **Python backend development** and **embedded systems / IoT**.
 
